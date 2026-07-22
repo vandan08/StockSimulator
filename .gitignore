@@ -1,0 +1,33 @@
+# Secrets — never commit provider API keys
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+
+# Go
+/tickerd/bin/
+/tickerd/tickerd
+/tickerd/tickerd.exe
+*.test
+*.out
+coverage.*
+
+# Recorded provider fixtures may be large / rate-limited; keep only curated ones
+# (tracked deliberately). Ignore scratch captures.
+/tickerd/testdata/scratch/
+
+# Node / Next.js (web app, added in M3)
+node_modules/
+/web/.next/
+/web/out/
+/web/build/
+npm-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

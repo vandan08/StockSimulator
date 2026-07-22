@@ -1,0 +1,8 @@
+# Normalize line endings: LF in the repo, checked out native on each OS.
+* text=auto eol=lf
+
+# Binary / non-diffable
+*.png binary
+*.jpg binary
+*.pdf binary
+*.lockb binary
